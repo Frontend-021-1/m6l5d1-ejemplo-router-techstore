@@ -1,5 +1,6 @@
 <script setup>
 import router from '@/router';
+import ProductCard from '@/components/ProductCard.vue';
 
 // javascript here
 const volver = () => {
@@ -8,10 +9,9 @@ const volver = () => {
 </script>
 
 <template>
-  <div>
-    <h1>Producto ID: {{ $route.params.codigo }}</h1>
-    <button class="btn btn-outline-primary" @click="volver">Volver</button>
-
+  <div class="my-4">
+    <ProductCard :producto="{ nombre: $route.params.codigo, descripcion: 'Producto muy bonito' }" />
+    <button class="btn btn-outline-primary mt-3" @click="volver">Volver</button>
   </div>
 </template>
 

@@ -20,7 +20,7 @@
       </div>
     </div>
   </nav>
-  <main>
+  <main class="container">
     <RouterView />
   </main>
 </template>
